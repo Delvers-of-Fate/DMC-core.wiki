@@ -11,6 +11,8 @@ Press `U` ingame to access the new currency overlay where you find how much of e
 
 Currently there's no way becides cheating - that you can obtain the new currencies. The currencies will be found as loot, or completing (upcoming) quests.
 
+You lose all the other currencies (except Gold) upon death.
+
 ## Editor
 ### TriggeredShop
 In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which what the core game has, for compatibility reasons.
