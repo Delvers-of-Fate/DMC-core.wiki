@@ -1,0 +1,12 @@
+There are currently 3 new currencies added
+* Platinum
+* Silver
+* Copper
+
+## Client
+Press `U` ingame to access the new currency overlay, where you'll see the money you currently have.
+
+## Editor
+### TriggeredShop
+In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which what the core game has, for compatibility reasons.
+
