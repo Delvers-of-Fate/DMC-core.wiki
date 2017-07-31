@@ -1,7 +1,7 @@
 There are currently 3 new currencies added
-* Platinum
-* Silver
-* Copper
+* Platinum <img src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_platinum.png">
+* Silver <img src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_silver.png">
+* Copper <img src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_copper.png">
 
 ## Client
 Press `U` ingame to access the new currency overlay where you find how much of each you are carrying.
