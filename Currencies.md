@@ -8,6 +8,9 @@ Press `U` ingame to access the new currency overlay, where you'll see the money 
 <img align="right" width="150" height="248" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_overlay.png">
 
 
+
+
+
 ## Editor
 ### TriggeredShop
 <img align="right" width="150" height="248" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
