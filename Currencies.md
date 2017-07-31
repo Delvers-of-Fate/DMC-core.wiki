@@ -20,6 +20,6 @@ In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which 
 
 ## Other
 ### Debug Overlay
-Inside the debug overlay, we created a seperate tab for the currencies. Spawning Gold without DMC-core is not possible.
+Inside the debug overlay, we created a seperate tab for the currencies. Spawning Gold without DMC-core (or D-U) is not possible.
 <img align="right" width="170" height="273" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_tab.png">
 
