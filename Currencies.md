@@ -7,6 +7,8 @@ There are currently 3 new currencies added
 Press `U` ingame to access the new currency overlay where you find how much of each you are currently carrying.
 <img align="right" width="150" height="248" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_overlay.png">
 
+<img align="right" width="284" height="150" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop.png">
+
 Currently there's no way becides cheating - that you can obtain the new currencies. The currencies will be found as loot, or completing (upcoming) quests.
 
 ## Editor
