@@ -16,7 +16,7 @@ You lose all the other currencies (except Gold) upon death.
 ## Editor
 ### TriggeredShop
 In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which what the core game has, for compatibility reasons.
-<img align="right" width="300" height="163" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
+<img align="right" width="220" height="120" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
 
 ## Other
 ### Debug Overlay
