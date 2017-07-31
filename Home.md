@@ -5,4 +5,4 @@ Welcome to the DMC-core wiki!
 - Sprinting with `Left Shift`
 - Currency overhaul, platinum, silver and copper
 - New currency overlay, press `U` to access ingame
-- Debug overlay remake! (from D-U)
+- Debug overlay remake! (inherited from D-U)
