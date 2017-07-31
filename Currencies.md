@@ -4,12 +4,8 @@ There are currently 3 new currencies added
 * Copper
 
 ## Client
-Press `U` ingame to access the new currency overlay, where you'll see the money you currently have.
+Press `U` ingame to access the new currency overlay where you find how much of each you are currently carrying.
 <img align="right" width="150" height="248" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_overlay.png">
-
-
-
-
 
 ## Editor
 ### TriggeredShop
