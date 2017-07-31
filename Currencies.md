@@ -18,5 +18,6 @@ In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which 
 
 ## Other
 ### Debug Overlay
+Inside the debug overlay, we created a seperate tab just for dropping $$$ out.
 <img align="right" width="170" height="273" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_tab.png">
 
