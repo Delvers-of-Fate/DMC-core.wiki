@@ -16,10 +16,9 @@ You lose all the other currencies (except Gold) upon death.
 ## Editor
 ### TriggeredShop
 In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which what the core game has, for compatibility reasons.
-<img align="right" width="220" height="120" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
+<img style="float: right;" width="220" height="120" alt="Currency Shop Editor" title="Currency Shop Editor" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
 
 ## Other
 ### Debug Overlay
 Inside the debug overlay, we created a seperate tab for the currencies. Spawning Gold without DMC-core (or D-U) is not possible.
-<img align="right" width="170" height="273" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_tab.png">
-
+<img style="float: right;" width="170" height="273" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_tab.png">
