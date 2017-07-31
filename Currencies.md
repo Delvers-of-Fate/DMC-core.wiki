@@ -16,3 +16,7 @@ Currently there's no way becides cheating - that you can obtain the new currenci
 In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which what the core game has, for compatibility reasons.
 <img align="right" width="300" height="163" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
 
+## Other
+### Debug Overlay
+<img align="right" width="170" height="273" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_tab.png">
+
