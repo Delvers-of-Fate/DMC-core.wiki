@@ -14,5 +14,5 @@ Press `U` ingame to access the new currency overlay, where you'll see the money 
 ## Editor
 ### TriggeredShop
 In the editor, you can specify `acceptedCurrency`, and defaults to `GOLD` which what the core game has, for compatibility reasons.
-<img width="300" height="163" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
+<img align="right" width="300" height="163" src="https://council-of-the-delverers.github.io/DMC-core/images/wiki/currencies/currency_shop_editor.png">
 
