@@ -5,6 +5,8 @@ There are currently 3 new currencies added
 
 ## Client
 Press `U` ingame to access the new currency overlay, where you'll see the money you currently have.
+![currency_overlay](https://council-of-the-delverers.github.io/DMC-core/images/currency_overlay.png)
+
 
 ## Editor
 ### TriggeredShop
