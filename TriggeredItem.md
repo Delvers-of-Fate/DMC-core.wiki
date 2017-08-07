@@ -1,4 +1,4 @@
-With TriggeredItem, you can trigger something if the player has the same item as speciefied in JSON.
+With TriggeredItem, you can trigger something if the player has the same item as specified in JSON.
 
 ## Editor
 Specify the item name which will be accepted, currently only works with the trigger type in the image. If the item held by the player is the same as the one specified it will trigger.
