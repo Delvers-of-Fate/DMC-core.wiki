@@ -1,1 +1,1 @@
-empty
+With TriggeredItem, you can trigger something if the player has the same item as speciefied in JSON.
