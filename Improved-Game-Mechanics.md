@@ -5,7 +5,7 @@ You can now sprint! Default key is `left shift`, and is currently not re-bindabl
 
 ### `player.dat`
 * You can disable sprinting with `"allowSprint": false`
-* You can change the sprint modifier with `sprintModifier: 0.15F`
+* You can change the sprint modifier with `"sprintModifier": 0.15F`
 
 ## Jumping
 Hey, jumping... many have been asking this on the forums, and we decided to add it. Our maps aren't 100% designed for it, but will be in the future. You obviously jump with `spacebar`, and not re-bindable either.
@@ -16,4 +16,4 @@ You can only jump when standing on a **solid** floor, and only if you don't have
 
 ### `player.dat`
 * You can disable jumping with `"allowJump": false`
-* You can change the jump modifier with `jumpModifier: 1.1F`
+* You can change the jump modifier with `"jumpModifier": 1.1F`
