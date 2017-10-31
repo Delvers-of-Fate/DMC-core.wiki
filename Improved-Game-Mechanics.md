@@ -17,3 +17,10 @@ You can only jump when standing on a **solid** floor, and only if you don't have
 ### `player.dat`
 * You can disable jumping with `"allowJump": false`
 * You can change the jump modifier with `"jumpModifier": 1.1F`
+
+## Other
+If debugging mode is enabled, these keybinds will be active
+- `Numpad 5` sets HP to 100
+- `V` toggles noclip
+- `C` kills all entities
+- `X` toggles hitboxes
