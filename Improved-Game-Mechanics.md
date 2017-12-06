@@ -24,3 +24,7 @@ If debugging mode is enabled, these keybinds will be active
 - `V` toggles noclip
 - `C` kills all entities
 - `X` toggles hitboxes
+
+Some default keybinds have also been changed
+- `Numpad 4` goes up one level
+- `Numpad 6` goes down one level
